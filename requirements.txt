@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+pydantic
+requests
+python-dotenv
+python-multipart
+
+# 👇 NUEVO
+langgraph==0.2.34
+langchain-core==0.2.39
+huggingface_hub
+numpy
+
+openai==1.40.3
+
+tiktoken
